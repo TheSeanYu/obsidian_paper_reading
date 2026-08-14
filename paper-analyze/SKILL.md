@@ -126,7 +126,18 @@ paper-backfill-links "论文/Robotics/.../paper.md" --dry-run
 
 ## Agent follow-up
 
-After archiving, read the created note and parsed Markdown, then fill or refine structured sections using [references/analysis_prompt.md](references/analysis_prompt.md). Do not overwrite user content. Keep images as `![[assets/images/name.png|800]]` and formulas in Obsidian MathJax delimiters (`$...$`, `$$...$$`). Normalize accidental delimiters with:
+After archiving, read the created note, parsed Markdown, image index, and [references/analysis_prompt.md](references/analysis_prompt.md). Identify one primary contribution type and at most one useful secondary type, then read only the matching adapters:
+
+- [learned model](references/type-learned-model.md)
+- [algorithm, optimization, planning, or control](references/type-algorithm-control.md)
+- [system or hardware](references/type-system-hardware.md)
+- [dataset or data resource](references/type-dataset.md)
+- [benchmark or evaluation protocol](references/type-benchmark.md)
+- [theory or formal result](references/type-theory.md)
+- [experimental or empirical study](references/type-empirical-study.md)
+- [survey, taxonomy, or position paper](references/type-survey.md)
+
+Use the primary adapter to organize dynamic subsections under the fixed top-level note structure. Merge only material dimensions from the secondary adapter and do not print the type labels in a normal note. Do not overwrite user content or `## 我的笔记`. Keep normal archive images as `![[assets/images/name.png|800]]` and formulas in Obsidian MathJax delimiters (`$...$`, `$$...$$`). Normalize accidental delimiters with:
 
 ```bash
 paper-normalize-math "<note-or-archive-path>"

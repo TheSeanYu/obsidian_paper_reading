@@ -23,7 +23,7 @@ ARXIV_MODERN_RE = re.compile(r"(?<!\d)(\d{4}\.\d{4,5})(v\d+)?(?!\d)", re.IGNOREC
 ARXIV_OLD_RE = re.compile(r"([a-z-]+(?:\.[A-Z]{2})?/\d{7})(v\d+)?", re.IGNORECASE)
 MAX_HTML_BYTES = 12 * 1024 * 1024
 MAX_PDF_BYTES = 200 * 1024 * 1024
-USER_AGENT = "obsidian-paper-reading/0.1.0 (+public research source resolver)"
+USER_AGENT = "obsidian-paper-reading/0.2.1 (+public research source resolver)"
 MARKDOWN_URL_RE = re.compile(r"\[[^\]]*\]\((https?://[^\s)]+)\)", re.IGNORECASE)
 PLAIN_URL_RE = re.compile(r"https?://[^\s<>\[\]()]+", re.IGNORECASE)
 

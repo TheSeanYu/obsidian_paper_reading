@@ -1,4 +1,4 @@
 interface:
   display_name: "Paper Analyze"
-  short_description: "Classify, archive, index, and search papers"
-  default_prompt: "Use $paper-analyze to classify and archive a paper or maintain my paper navigation index."
+  short_description: "Analyze, classify, archive, and index papers"
+  default_prompt: "Use $paper-analyze to turn a research paper into a type-adaptive structured Obsidian note."

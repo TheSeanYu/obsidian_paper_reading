@@ -743,25 +743,18 @@ def make_note(*, title: str, source: dict[str, Any], cfg: dict[str, Any], catego
 
 ## 研究背景与问题
 
-## 方法概述
+## 核心方案与研究设计
 
-### 核心方法
+%% Agent：先选择一至两个类型适配器，再用 2-5 句话建立核心直觉，并按论文内容动态组织三级标题。 %%
 
-### 关键公式
+## 关键图表与结构
 
-### 方法架构与图片
+%% Agent：从图片索引中选择 1-5 个真正帮助理解论文的图表；没有高价值图表时可以不嵌入。 %%
 """
-    if image_index and image_index.exists():
-        imgs = re.findall(r"^- 文件名：(.+)$", image_index.read_text(encoding="utf-8", errors="ignore"), flags=re.M)[:5]
-        for img in imgs:
-            body += f"- ![[assets/images/{img}|800]]\n"
     body += """
-## 实验与证据
-- **数据集/任务**：--
-- **基线**：--
-- **指标**：--
-- **主要结果**：--
-- **消融与稳健性**：--
+## 验证方式与证据
+
+%% Agent：根据主要贡献类型组织实验、仿真、真实部署、数据质量审计、Benchmark 对比、理论证明或统计分析。 %%
 
 ## 深度分析
 

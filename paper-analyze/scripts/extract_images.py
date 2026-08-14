@@ -139,7 +139,7 @@ def download_public_pdf(pdf_url, temp_dir, max_bytes=200 * 1024 * 1024):
                 stream=True,
                 timeout=(15, 90),
                 allow_redirects=True,
-                headers={'User-Agent': 'obsidian-paper-reading/0.1.0'},
+                headers={'User-Agent': 'obsidian-paper-reading/0.2.1'},
             ) as response:
                 response.raise_for_status()
                 total = 0

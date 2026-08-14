@@ -47,10 +47,10 @@ paper-archive-inbox
    - `status=already-archived`: PDF filename already exists in the archive; duplicate creation was skipped.
    - `parse_source` must be preserved in the note. Expected values include `mineru-agent-api`, `mineru-standard-api`, `existing-companion-md`, `pypdf-fallback`, `pypdf2-fallback`, or `pymupdf4llm-fallback`.
 
-4. For each archived paper, read the parsed Markdown asset and fill the main note using `references/structured_summary_prompt.md`.
-   - Load that reference before summarizing.
-   - Use only the parsed paper content and the PDF metadata; do not invent missing results.
-   - Keep Obsidian wiki-links relative to the vault.
+4. For each archived paper, use the canonical contract from [paper-analyze/references/analysis_prompt.md](../paper-analyze/references/analysis_prompt.md).
+   - Read the parsed Markdown and image index first.
+   - Select one primary contribution type and at most one secondary type, then load only the matching sibling adapter under `../paper-analyze/references/`.
+   - Preserve frontmatter, the source callout, user content, and `## 我的笔记`; do not use the legacy ML-only section order.
 
 5. The script copies PDF/Markdown into the vault archive, then moves the original inbox PDF and any companion Markdown into `inbox/归档/YYYY-MM-DD/`. Use `--keep-source` only if the user asks not to move inbox originals.
 
