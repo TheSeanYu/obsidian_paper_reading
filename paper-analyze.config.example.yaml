@@ -1,0 +1,17 @@
+language: zh
+vault_path: /path/to/your/Obsidian/Vault
+inbox: /path/to/your/paper-inbox
+archive_root: 论文
+processed_dir_name: 归档
+extract_images: true
+unknown_category: 其他
+maintain_paper_index: true
+paper_index_filename: 论文导航.md
+
+# Keep MinerU credentials outside this repository.
+mineru_config_env: ~/.config/obsidian-paper-archiver/config.env
+
+# Optional aliases for live taxonomy leaves.
+# category_aliases:
+#   Robotics/视觉语言动作-VLA/连续-扩散-流匹配: [pi0, action flow]
+

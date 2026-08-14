@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Search"
+  short_description: "Search archived Obsidian paper notes"
+  default_prompt: "Use $paper-search to find relevant paper notes in my Obsidian archive."

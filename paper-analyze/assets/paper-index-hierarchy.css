@@ -1,0 +1,47 @@
+/* Managed by paper-analyze. Applies only to the generated paper index. */
+
+/* Reading view: indent category headings only. */
+body .markdown-preview-view.paper-index-hierarchy h3 {
+  padding-inline-start: 2rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-preview-view.paper-index-hierarchy h4 {
+  padding-inline-start: 4rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-preview-view.paper-index-hierarchy h5 {
+  padding-inline-start: 6rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-preview-view.paper-index-hierarchy h6 {
+  padding-inline-start: 8rem !important;
+  box-sizing: border-box;
+}
+
+/* Live Preview and source mode in Obsidian 1.12.x. */
+body .markdown-source-view.mod-cm6.paper-index-hierarchy
+  .cm-line:is(.HyperMD-header-3, :has(.cm-header-3)) {
+  padding-inline-start: 2rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-source-view.mod-cm6.paper-index-hierarchy
+  .cm-line:is(.HyperMD-header-4, :has(.cm-header-4)) {
+  padding-inline-start: 4rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-source-view.mod-cm6.paper-index-hierarchy
+  .cm-line:is(.HyperMD-header-5, :has(.cm-header-5)) {
+  padding-inline-start: 6rem !important;
+  box-sizing: border-box;
+}
+
+body .markdown-source-view.mod-cm6.paper-index-hierarchy
+  .cm-line:is(.HyperMD-header-6, :has(.cm-header-6)) {
+  padding-inline-start: 8rem !important;
+  box-sizing: border-box;
+}

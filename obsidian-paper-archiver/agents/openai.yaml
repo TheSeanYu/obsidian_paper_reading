@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Paper Archiver"
+  short_description: "Archive paper PDFs into an Obsidian vault"
+  default_prompt: "Use $obsidian-paper-archiver to scan my paper inbox and archive new PDFs into Obsidian."
